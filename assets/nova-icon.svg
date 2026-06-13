@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+<title>Nova Code Studio NC Icon</title>
+<defs>
+  <linearGradient id="g1" x1="0" x2="1" y1="0" y2="1">
+    <stop offset="0" stop-color="#20f4ff"/>
+    <stop offset="0.45" stop-color="#0d7cff"/>
+    <stop offset="1" stop-color="#0062ff"/>
+  </linearGradient>
+  <linearGradient id="silver" x1="0" x2="1" y1="0" y2="1">
+    <stop offset="0" stop-color="#ffffff"/>
+    <stop offset="0.55" stop-color="#c9d6e8"/>
+    <stop offset="1" stop-color="#ffffff"/>
+  </linearGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+    <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#008cff" flood-opacity="0.45"/>
+  </filter>
+</defs>
+<rect width="512" height="512" rx="110" fill="#061229"/>
+<path d="M77 352c99 52 265 40 355-52" fill="none" stroke="url(#g1)" stroke-width="18" stroke-linecap="round" filter="url(#shadow)"/>
+<path d="M75 360c-50-80 58-185 199-220 109-27 205 0 223 58" fill="none" stroke="#18d8ff" stroke-width="9" stroke-linecap="round" opacity=".88"/>
+<path d="M102 354V143h70l128 159V143h69v226h-66L172 207v147z" fill="url(#g1)" filter="url(#shadow)"/>
+<path d="M402 159c-70-35-151-2-173 71-20 68 23 135 92 151 35 8 68 2 96-14v-75c-23 23-61 30-93 17-39-16-57-62-37-99 20-39 69-52 115-22z" fill="url(#silver)" filter="url(#shadow)"/>
+<path d="M256 93l13 36 36 13-36 13-13 36-13-36-36-13 36-13z" fill="#7cf7ff"/>
+</svg>

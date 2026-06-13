@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 210" role="img" aria-labelledby="title">
+<title>Nova Code Studio Logo</title>
+<defs>
+  <linearGradient id="blue" x1="0" x2="1" y1="0" y2="1">
+    <stop offset="0" stop-color="#20f4ff"/><stop offset=".45" stop-color="#0d7cff"/><stop offset="1" stop-color="#0062ff"/>
+  </linearGradient>
+  <linearGradient id="silver" x1="0" x2="1" y1="0" y2="1">
+    <stop offset="0" stop-color="#fff"/><stop offset=".5" stop-color="#c9d6e8"/><stop offset="1" stop-color="#fff"/>
+  </linearGradient>
+  <filter id="ds" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#008cff" flood-opacity=".38"/></filter>
+</defs>
+<g transform="translate(0 12) scale(.36)">
+  <path d="M77 352c99 52 265 40 355-52" fill="none" stroke="url(#blue)" stroke-width="18" stroke-linecap="round" filter="url(#ds)"/>
+  <path d="M75 360c-50-80 58-185 199-220 109-27 205 0 223 58" fill="none" stroke="#18d8ff" stroke-width="9" stroke-linecap="round" opacity=".9"/>
+  <path d="M102 354V143h70l128 159V143h69v226h-66L172 207v147z" fill="url(#blue)" filter="url(#ds)"/>
+  <path d="M402 159c-70-35-151-2-173 71-20 68 23 135 92 151 35 8 68 2 96-14v-75c-23 23-61 30-93 17-39-16-57-62-37-99 20-39 69-52 115-22z" fill="url(#silver)" filter="url(#ds)"/>
+  <path d="M256 93l13 36 36 13-36 13-13 36-13-36-36-13 36-13z" fill="#7cf7ff"/>
+</g>
+<text x="210" y="78" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="1">Nova Code</text>
+<text x="212" y="132" fill="#21d7ff" font-family="Segoe UI, Arial, sans-serif" font-size="31" font-weight="700" letter-spacing="15">STUDIO</text>
+<text x="214" y="173" fill="#9fb4d8" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="5">INNOVATE • CODE • ELEVATE</text>
+</svg>
